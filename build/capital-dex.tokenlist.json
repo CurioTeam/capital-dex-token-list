@@ -1,10 +1,10 @@
 {
   "name": "Capital DEX",
-  "timestamp": "2024-09-12T15:36:56.846Z",
+  "timestamp": "2026-07-15T21:27:28.367Z",
   "version": {
     "major": 1,
     "minor": 14,
-    "patch": 15
+    "patch": 16
   },
   "tags": {},
   "logoURI": "https://raw.githubusercontent.com/CurioTeam/capital-dex-token-list/master/assets/logo.svg",
@@ -140,6 +140,30 @@
       "decimals": 18,
       "chainId": 97,
       "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/binance/info/logo.png"
+    },
+    {
+      "name": "Tether USD",
+      "address": "0x6E4f0B062f568bbfdE829811B2AfcF0177Ef7E27",
+      "symbol": "USDT",
+      "decimals": 6,
+      "chainId": 11155111,
+      "logoURI": "https://raw.githubusercontent.com/neonlabsorg/token-list/main/assets/tether-usdt-logo.svg"
+    },
+    {
+      "name": "Wrapped Ether",
+      "address": "0xDe82Ca1c4fA2D583825b945902a9415C46b66252",
+      "symbol": "WETH",
+      "decimals": 18,
+      "chainId": 11155111,
+      "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png"
+    },
+    {
+      "name": "Herculis Gold Coin",
+      "address": "0x1ed71a140866c94Ec0d7854Fd32C296f323155f2",
+      "symbol": "XAUH",
+      "decimals": 18,
+      "chainId": 11155111,
+      "logoURI": "https://raw.githubusercontent.com/CurioTeam/capital-dex-token-list/master/assets/tokens/xauh.png"
     },
     {
       "name": "Curio Governance Token",

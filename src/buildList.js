@@ -5,6 +5,7 @@ const bscTestnet = require('./tokens/bsc-testnet.json');
 const goerli = require('./tokens/goerli.json');
 const neonEvmDevnet = require('./tokens/neon-evm-devnet.json');
 const europaTestnet = require('./tokens/europa-testnet.json');
+const sepolia = require('./tokens/sepolia.json');
 
 module.exports = function buildList() {
   const parsed = version.split('.');
@@ -27,6 +28,7 @@ module.exports = function buildList() {
       ...auroraTestnet,
       ...bscTestnet,
       ...goerli,
+      ...sepolia,
       ...neonEvmDevnet,
       ...europaTestnet,
     ]
