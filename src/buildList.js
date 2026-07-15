@@ -1,6 +1,7 @@
 const { version } = require('../package.json');
 const neonEvmMainnet = require('./tokens/neon-evm-mainnet.json');
 const europaMainnet = require('./tokens/europa-mainnet.json');
+const sepolia = require('./tokens/sepolia.json');
 
 module.exports = function buildList() {
   const parsed = version.split('.');
@@ -19,6 +20,7 @@ module.exports = function buildList() {
       'default'
     ],
     tokens: [
+      ...sepolia,
       ...neonEvmMainnet,
       ...europaMainnet,
     ]
